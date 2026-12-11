@@ -1,0 +1,11 @@
+services:
+  paper-trader:
+    build: .
+    container_name: solana-ai-paper-trader
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - paper_data:/srv/data
+volumes:
+  paper_data:
